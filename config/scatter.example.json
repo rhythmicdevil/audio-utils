@@ -1,0 +1,12 @@
+{
+  "clips": [
+    { "path": "../clips/beep.wav", "weight": 5 },
+    { "path": "../clips/blip.wav", "weight": 3 },
+    { "path": "../clips/hum.mp3", "weight": 1 }
+  ],
+  "gap_seconds": { "min": 1, "max": 3 },
+  "final_length_seconds": 60,
+  "output_path": "../output.wav",
+  "sample_rate": 44100,
+  "channels": 2
+}
